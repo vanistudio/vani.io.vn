@@ -1,0 +1,17 @@
+[
+    {
+        "id": 1,
+        "name": "Windows",
+        "image": "https://vani.io.vn/cdn/os/windows.png"
+    },
+    {
+        "id": 2,
+        "name": "MacOS",
+        "image": "https://vani.io.vn/cdn/os/macos.png"
+    },
+    {
+        "id": 3,
+        "name": "Linux",
+        "image": "https://vani.io.vn/cdn/os/linux.png"
+    }
+]

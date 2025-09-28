@@ -1,0 +1,55 @@
+{   
+    "author": "vani",
+    "contracts": [
+        {
+            "id": 1,
+            "season": "Episode 01: IGNITION",
+            "image": "/vani.io.vn/cdn/game/valorant/images/contracts/Valorant_ignition_act1.webp",
+            "act": [
+                {
+                    "name": "Act 1",
+                    "image": "/vani.io.vn/cdn/game/valorant/images/contracts/Valorant_ignition_act1.webp",
+                    "beginAt": "2nd June, 2020",
+                    "endAt": "4th August, 2020"
+                },
+                {
+                    "name": "Act 2",
+                    "image": "/vani.io.vn/cdn/game/valorant/images/contracts/Valorant_ignition_act2.webp",
+                    "beginAt": "4th August, 2020",
+                    "endAt": "13th October, 2020"
+                },
+                {
+                    "name": "Act 3",
+                    "image": "/vani.io.vn/cdn/game/valorant/images/contracts/Valorant_ignition_act3.webp",
+                    "beginAt": "13th October, 2020",
+                    "endAt": "12th January, 2021"
+                }
+            ]
+        },
+        {
+            "id": 2,
+            "season": "Episode 02: FORMATION",
+            "image": "/vani.io.vn/cdn/game/valorant/images/contracts/Valorant_formation.webp",
+            "act": [
+                {
+                    "name": "Act 1",
+                    "image": "/vani.io.vn/cdn/game/valorant/images/contracts/Valorant_formation_act1.webp",
+                    "beginAt": "12th January, 2021",
+                    "endAt": "2nd March, 2021"
+                },
+                {
+                    "name": "Act 2",
+                    "image": "/vani.io.vn/cdn/game/valorant/images/contracts/Valorant_formation_act2.webp",
+                    "beginAt": "2nd March, 2021",
+                    "endAt": "27th April, 2021"
+                },
+                {
+                    "name": "Act 3",
+                    "image": "/vani.io.vn/cdn/game/valorant/images/contracts/Valorant_formation_act3.webp",
+                    "beginAt": "27th April, 2021",
+                    "endAt": "22nd June, 2021"
+                }
+            ]
+        }
+    ]
+}
