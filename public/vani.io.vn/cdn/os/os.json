@@ -2,16 +2,61 @@
     {
         "id": 1,
         "name": "Windows",
-        "image": "https://vani.io.vn/cdn/os/windows.png"
+        "image": "/vani.io.vn/cdn/os/images/windows.png"
     },
     {
         "id": 2,
         "name": "MacOS",
-        "image": "https://vani.io.vn/cdn/os/macos.png"
+        "image": "/vani.io.vn/cdn/os/images/macos.png"
     },
     {
         "id": 3,
-        "name": "Linux",
-        "image": "https://vani.io.vn/cdn/os/linux.png"
+        "name": "Alma Linux",
+        "image": "/vani.io.vn/cdn/os/images/alma.png"
+    },
+    {
+        "id": 4,
+        "name": "Debian",
+        "image": "/vani.io.vn/cdn/os/images/debian.png"
+    },
+    {
+        "id": 5,
+        "name": "Fedora",
+        "image": "/vani.io.vn/cdn/os/images/fedora.png"
+    },
+    {
+        "id": 6,
+        "name": "Kali Linux",
+        "image": "/vani.io.vn/cdn/os/images/kali.png"
+    },
+    {
+        "id": 7,
+        "name": "Linux Mint",
+        "image": "/vani.io.vn/cdn/os/images/mint.png"
+    },
+    {
+        "id": 8,
+        "name": "CentOS",
+        "image": "/vani.io.vn/cdn/os/images/centos.png"
+    },
+    {
+        "id": 9,
+        "name": "Arch Linux",
+        "image": "/vani.io.vn/cdn/os/images/arch.png"
+    },
+    {
+        "id": 10,
+        "name": "Pop!_OS",
+        "image": "/vani.io.vn/cdn/os/images/popos.png"
+    },
+    {
+        "id": 11,
+        "name": "Rocky Linux",
+        "image": "/vani.io.vn/cdn/os/images/rocky.png"
+    },
+    {
+        "id": 12,
+        "name": "Ubuntu",
+        "image": "/vani.io.vn/cdn/os/images/ubuntu.png"
     }
 ]

@@ -3444,6 +3444,13 @@
         "tierIcon": "https://c-valorant-api.op.gg/Assets/ContentTiers/12683D76-48D7-84A3-4E09-6985794F0445.svg",
         "price": null,
         "tier": "Select"
+      },
+      {
+        "name": "Wasteland Bucky",
+        "image": "https://c-valorant-api.op.gg/Assets/WeaponSkins/8CAA76FA-45AF-3893-FBD3-A588FE33104F.png",
+        "tierIcon": null,
+        "price": null,
+        "tier": null
       }
     ],
     "Judge": [
@@ -4183,6 +4190,13 @@
         "tierIcon": "https://c-valorant-api.op.gg/Assets/ContentTiers/12683D76-48D7-84A3-4E09-6985794F0445.svg",
         "price": null,
         "tier": "Select"
+      },
+      {
+        "name": "Wasteland Bulldog",
+        "image": "https://c-valorant-api.op.gg/Assets/WeaponSkins/09787460-4968-BFE4-8AEA-1FB276A2F628.png",
+        "tierIcon": null,
+        "price": null,
+        "tier": null
       }
     ],
     "Guardian": [
@@ -5188,6 +5202,13 @@
         "tierIcon": "https://c-valorant-api.op.gg/Assets/ContentTiers/12683D76-48D7-84A3-4E09-6985794F0445.svg",
         "price": null,
         "tier": "Select"
+      },
+      {
+        "name": "Wasteland Phantom",
+        "image": "https://c-valorant-api.op.gg/Assets/WeaponSkins/4F04A759-4406-9AB7-18B4-0A9044ECDD60.png",
+        "tierIcon": null,
+        "price": null,
+        "tier": null
       }
     ],
     "Vandal": [
@@ -6230,6 +6251,13 @@
         "tierIcon": "https://c-valorant-api.op.gg/Assets/ContentTiers/12683D76-48D7-84A3-4E09-6985794F0445.svg",
         "price": null,
         "tier": "Select"
+      },
+      {
+        "name": "Wasteland Outlaw",
+        "image": "https://c-valorant-api.op.gg/Assets/WeaponSkins/12335C7B-40C6-1B4F-379D-DB92E7AEC2FB.png",
+        "tierIcon": null,
+        "price": null,
+        "tier": null
       }
     ],
     "Operator": [
@@ -8149,6 +8177,13 @@
         "tierIcon": "https://c-valorant-api.op.gg/Assets/ContentTiers/E046854E-406C-37F4-6607-19A9BA8426FC.svg",
         "price": null,
         "tier": "Exclusive"
+      },
+      {
+        "name": "Wasteland Crowbar",
+        "image": "https://c-valorant-api.op.gg/Assets/WeaponSkins/9EDFEC92-43C6-FD03-4456-64B816DB778C.png",
+        "tierIcon": null,
+        "price": null,
+        "tier": null
       }
     ]
   },
@@ -16265,7 +16300,42 @@
       "image": "https://c-valorant-api.op.gg/Assets/WeaponSkins/9EDFEC92-43C6-FD03-4456-64B816DB778C.png",
       "tierIcon": "https://c-valorant-api.op.gg/Assets/ContentTiers/E046854E-406C-37F4-6607-19A9BA8426FC.svg",
       "tier": "Exclusive"
+    },
+    "wasteland bucky": {
+      "weapon": "Bucky",
+      "price": null,
+      "image": "https://c-valorant-api.op.gg/Assets/WeaponSkins/8CAA76FA-45AF-3893-FBD3-A588FE33104F.png",
+      "tierIcon": null,
+      "tier": null
+    },
+    "wasteland bulldog": {
+      "weapon": "Bulldog",
+      "price": null,
+      "image": "https://c-valorant-api.op.gg/Assets/WeaponSkins/09787460-4968-BFE4-8AEA-1FB276A2F628.png",
+      "tierIcon": null,
+      "tier": null
+    },
+    "wasteland phantom": {
+      "weapon": "Phantom",
+      "price": null,
+      "image": "https://c-valorant-api.op.gg/Assets/WeaponSkins/4F04A759-4406-9AB7-18B4-0A9044ECDD60.png",
+      "tierIcon": null,
+      "tier": null
+    },
+    "wasteland outlaw": {
+      "weapon": "Outlaw",
+      "price": null,
+      "image": "https://c-valorant-api.op.gg/Assets/WeaponSkins/12335C7B-40C6-1B4F-379D-DB92E7AEC2FB.png",
+      "tierIcon": null,
+      "tier": null
+    },
+    "wasteland crowbar": {
+      "weapon": "Melee",
+      "price": null,
+      "image": "https://c-valorant-api.op.gg/Assets/WeaponSkins/9EDFEC92-43C6-FD03-4456-64B816DB778C.png",
+      "tierIcon": null,
+      "tier": null
     }
   },
-  "generatedAt": "2025-09-28T08:32:10.149Z"
+  "generatedAt": "2025-10-06T07:24:40.093Z"
 }

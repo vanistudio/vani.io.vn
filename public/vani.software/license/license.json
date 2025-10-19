@@ -1,0 +1,23 @@
+{
+  "dev": "Vani Studio",
+  "license": [
+    {
+      "name": "MenzuChecker",
+      "owner": "Lê Minh Vũ",
+      "domain": "https://checkskin.menzu.vn",
+      "license": "gP7SWyK4RGfIW6vXAR3cO8vCZ0XD4rcq"
+    },
+    {
+      "name": "MenzuRental",
+      "owner": "Lê Minh Vũ",
+      "domain": "https://rental.menzu.vn",
+      "license": "FBC841FE82B831832D42E3BC8B9CF"
+    },
+    {
+      "name": "MMOSTORE",
+      "owner": "Phạm Mạnh Anh Tuấn",
+      "domain": "https://random1k.vn",
+      "license": "VbgEhl4yvYIoiSk3KFehJPJWIWzwaL9s"
+    }
+  ]
+}

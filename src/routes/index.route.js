@@ -13,5 +13,4 @@ router.get('/storage', (req, res) => {
 router.get('/contact', (req, res) => {
     res.render('pages/contact', { title: 'Contact' });
 });
-
 module.exports = router;
